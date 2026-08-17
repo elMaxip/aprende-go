@@ -2,11 +2,13 @@ package main
 
 import (
 	"fmt"
+
+	"github.com/pkg/errors"
 )
 
 /*
 	Los errores nativos de Go no guardan la línea de código donde ocurrieron. Para
-	solucionar esto en entornos reales, se suele usar la librería externa ://github.com
+	solucionar esto en entornos reales, se suele usar la librería externa github.com/pkg/errors
 	para adjuntar la pila de llamadas (stack trace).
 */
 
